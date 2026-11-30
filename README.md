@@ -156,7 +156,7 @@ The website is configured for automatic deployment to GitHub Pages.
 
 1. **Enable GitHub Pages**:
    - Go to repository Settings → Pages
-   - Select "Deploy from a branch", then `gh-pages` and `/(root)`
+   - Set Source to "GitHub Actions"
    - Leave the custom domain empty
 
 2. **Push code**:
