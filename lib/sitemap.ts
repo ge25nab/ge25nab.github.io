@@ -1,5 +1,5 @@
 export function generateSitemap() {
-  const baseUrl = (process.env.NEXT_PUBLIC_BASE_URL || 'https://xingcheng-zhou.com').replace(/\/$/, '')
+  const baseUrl = (process.env.NEXT_PUBLIC_BASE_URL || 'https://ge25nab.github.io').replace(/\/$/, '')
 
   const pages = [
     '/',

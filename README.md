@@ -157,7 +157,7 @@ The website is configured for automatic deployment to GitHub Pages.
 1. **Enable GitHub Pages**:
    - Go to repository Settings → Pages
    - Select "Deploy from a branch", then `gh-pages` and `/(root)`
-   - Set the custom domain to `xingcheng-zhou.com` and enable HTTPS
+   - Leave the custom domain empty
 
 2. **Push code**:
    ```bash
@@ -172,7 +172,7 @@ The website is configured for automatic deployment to GitHub Pages.
    - Build static site
    - Deploy to GitHub Pages
 
-4. **Access website**: `https://xingcheng-zhou.com/`
+4. **Access website**: `https://ge25nab.github.io/`
 
 #### Method 2: Manual Deployment
 
