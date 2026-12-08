@@ -58,6 +58,12 @@ export default function RootLayout({
             gtag('config', 'G-0E3RMXDRS3');
           `}
         </Script>
+        {/* Cloudflare Web Analytics (manual JS snippet; DNS is not proxied, so it cannot be auto-injected) */}
+        <Script
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "23813a1d790145029e70bee815216cde"}'
+          strategy="afterInteractive"
+        />
       </head>
       <body className={inter.className}>
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
