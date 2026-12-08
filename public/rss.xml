@@ -2,11 +2,11 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title><![CDATA[Xingcheng Zhou's Personal Website]]></title>
-    <link>https://ge25nab.github.io</link>
+    <link>https://xingchengzhou.com</link>
     <description><![CDATA[Xingcheng Zhou's Personal Website]]></description>
     <language>en-us</language>
-    <atom:link href="https://ge25nab.github.io/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 20:46:31 GMT</lastBuildDate>
+    <atom:link href="https://xingchengzhou.com/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 08 Dec 2026 22:11:19 GMT</lastBuildDate>
     <item>
         <title><![CDATA[TUMTraffic VideoQA: A Benchmark for Unified Spatio-Temporal Video Understanding in Traffic Scenes]]></title>
         <link>https://traffix-videoqa.github.io/</link>

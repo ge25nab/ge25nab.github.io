@@ -27,7 +27,7 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          NEXT_PUBLIC_BASE_URL: https://ge25nab.github.io
+          NEXT_PUBLIC_BASE_URL: https://xingchengzhou.com
 
       - name: Keep Next.js assets on GitHub Pages
         run: touch out/.nojekyll

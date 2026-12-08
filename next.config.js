@@ -1,5 +1,5 @@
 /** @type {import('next').NextConfig} */
-// Served from the root of the GitHub Pages user site (https://ge25nab.github.io/),
+// Served from the root of the custom domain (https://xingchengzhou.com/),
 // so no basePath is needed.
 const basePath = '';
 

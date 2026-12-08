@@ -172,7 +172,7 @@ The website is configured for automatic deployment to GitHub Pages.
    - Build static site
    - Deploy to GitHub Pages
 
-4. **Access website**: `https://ge25nab.github.io/`
+4. **Access website**: `https://xingchengzhou.com/`
 
 #### Method 2: Manual Deployment
 

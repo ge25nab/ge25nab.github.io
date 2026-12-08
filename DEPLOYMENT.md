@@ -1,6 +1,6 @@
 # 部署说明
 
-本站只有一套 GitHub Pages 部署。`master` 或 `main` 有新提交后，`.github/workflows/deploy-static.yml` 会构建静态文件，并通过 GitHub Pages 官方 Actions（`upload-pages-artifact` + `deploy-pages`）直接发布到 `https://ge25nab.github.io/`。
+本站只有一套 GitHub Pages 部署。`master` 或 `main` 有新提交后，`.github/workflows/deploy-static.yml` 会构建静态文件，并通过 GitHub Pages 官方 Actions（`upload-pages-artifact` + `deploy-pages`）直接发布到 `https://xingchengzhou.com/`。
 
 ## GitHub 仓库设置
 
@@ -16,6 +16,6 @@
 
 将改动提交并推送到 `master`（或 `main`）。随后查看仓库的 **Actions → Build and Deploy**，确认 `build` 和 `deploy` 都成功。站点通常会在几分钟内更新，不需要手动上传文件或修改 DNS。
 
-本地构建可使用 `NEXT_PUBLIC_BASE_URL=https://ge25nab.github.io npm run build`。输出在 `out/`，推送源代码后由工作流重新构建；本地 `out/` 不提交到仓库。
+本地构建可使用 `NEXT_PUBLIC_BASE_URL=https://xingchengzhou.com npm run build`。输出在 `out/`，推送源代码后由工作流重新构建；本地 `out/` 不提交到仓库。
 
 如果部署失败，先查看失败步骤。若部署成功但线上仍是旧版，再核对 Pages 设置和浏览器缓存。

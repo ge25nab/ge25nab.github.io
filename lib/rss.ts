@@ -3,7 +3,7 @@ import { getSiteConfig, getPublications } from './content'
 export function generateRSS() {
   const config = getSiteConfig()
   const publications = getPublications()
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://ge25nab.github.io'
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://xingchengzhou.com'
   const siteUrl = baseUrl
   const siteTitle = config.site.title
   const siteDescription = config.site.description
