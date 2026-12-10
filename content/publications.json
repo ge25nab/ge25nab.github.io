@@ -31,7 +31,8 @@
     "year": 2026,
     "venue": "ACL Findings",
     "links": {
-      "Paper": "https://arxiv.org/pdf/2604.20460"
+      "Paper": "https://arxiv.org/pdf/2604.20460",
+      "Project": "https://xingchengzhou.com/CCTVBench/"
     },
     "image": "/assets/img/publications/trafficbench.jpg"
   },
